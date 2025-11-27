@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.env
+.streamlit/
+.github/
+*.pyc
+*.pyo
+*.log
+*.sqlite3
+*.db
+*.DS_Store
+*.egg-info/
+dist/
+build/
